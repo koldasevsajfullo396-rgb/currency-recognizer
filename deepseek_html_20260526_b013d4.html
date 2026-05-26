@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Распознаватель валют по названию - быстрое определение валюты по названию, коду или стране">
+    <meta name="keywords" content="валюта, распознавание, доллар, евро, рубль, currency recognizer">
+    <meta name="author" content="Your Name">
+    <meta property="og:title" content="Распознаватель валют">
+    <meta property="og:description" content="Мгновенное распознавание валюты по названию на русском и английском языках">
+    <meta property="og:type" content="website">
+    <title>Currency Recognizer | Распознаватель валют</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💱</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <h1>💱 Распознаватель валют</h1>
+            <p class="subtitle">Currency Recognizer</p>
+            <p class="description">Введите название, код или страну для поиска валюты</p>
+        </header>
+
+        <main>
+            <div class="search-box">
+                <span class="search-icon" aria-hidden="true">🔍</span>
+                <input 
+                    type="text" 
+                    id="searchInput" 
+                    placeholder="Например: доллар, евро, jpy, Швейцария..."
+                    autocomplete="off"
+                    aria-label="Поиск валюты"
+                >
+                <button id="clearButton" class="clear-button" aria-label="Очистить поиск" style="display: none;">
+                    ✕
+                </button>
+            </div>
+
+            <div id="resultsContainer" class="results-container" role="list">
+                <!-- Динамический контент -->
+            </div>
+
+            <div id="stats" class="stats" style="display: none;">
+                Найдено: <span id="resultsCount">0</span> валют(ы)
+            </div>
+        </main>
+
+        <footer class="app-footer">
+            <p>Данные обновлены: 2024 | <a href="https://github.com/yourusername/currency-recognizer" target="_blank" rel="noopener">GitHub</a></p>
+        </footer>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
